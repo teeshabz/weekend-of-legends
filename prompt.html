@@ -42,6 +42,8 @@ background-color:#EFE9DD;background-image:linear-gradient(rgba(26,25,23,.055) 1p
 @keyframes marquee_d{from{transform:translateX(0)}to{transform:translateX(-100%)}}
 @media (prefers-reduced-motion: reduce){.v-d .led span{animation:none}}
 .v-d .bang{position:absolute;left:516px;top:36px;width:224px;z-index:6;transform-origin:30% 70%;animation:pop_d .9s cubic-bezier(.2,1.6,.4,1) .7s both}
+.v-d .bangl .bang{cursor:pointer;transition:filter .15s ease}
+.v-d .bangl:hover .bang{filter:drop-shadow(4px 4px 0 rgba(26,25,23,.25))}
 .v-d .bang text{font-family:'Bangers',Impact,sans-serif;letter-spacing:2px;paint-order:stroke;stroke:#1A1917;stroke-linejoin:round}
 @keyframes pop_d{0%{transform:scale(.1) rotate(-10deg);opacity:0}60%{transform:scale(1.08) rotate(10deg);opacity:1}100%{transform:scale(1) rotate(7deg);opacity:1}}
 .v-d .road{position:absolute;left:548px;right:0;top:724px;height:70px;z-index:5;pointer-events:none}
@@ -144,6 +146,8 @@ background-color:#EFE9DD;background-image:linear-gradient(rgba(26,25,23,.055) 1p
 @keyframes marquee_p{from{transform:translateX(0)}to{transform:translateX(-100%)}}
 @media (prefers-reduced-motion: reduce){.v-p .led span{animation:none}}
 .v-p .bang{position:absolute;left:516px;top:36px;width:224px;z-index:6;transform-origin:30% 70%;animation:pop_p .9s cubic-bezier(.2,1.6,.4,1) .7s both}
+.v-p .bangl .bang{cursor:pointer;transition:filter .15s ease}
+.v-p .bangl:hover .bang{filter:drop-shadow(4px 4px 0 rgba(26,25,23,.25))}
 .v-p .bang text{font-family:'Bangers',Impact,sans-serif;letter-spacing:2px;paint-order:stroke;stroke:#1A1917;stroke-linejoin:round}
 @keyframes pop_p{0%{transform:scale(.1) rotate(-10deg);opacity:0}60%{transform:scale(1.08) rotate(10deg);opacity:1}100%{transform:scale(1) rotate(7deg);opacity:1}}
 .v-p .road{position:absolute;left:548px;right:0;top:724px;height:70px;z-index:5;pointer-events:none}
