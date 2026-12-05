@@ -4,57 +4,240 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>itinerary · Weekend of Legends</title>
-<meta name="description" content="vol. iv · dec 11–13">
+<meta name="description" content="dec 11–13">
 <meta property="og:title" content="Weekend of Legends">
-<meta property="og:description" content="vol. iv · dec 11–13">
-<meta name="theme-color" content="#15120F">
-<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css">
+<meta property="og:description" content="dec 11–13">
+<meta name="theme-color" content="#EFE9DD">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/silkscreen-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Silkscreen';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/silkscreen-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Silkscreen';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/silkscreen-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Bangers';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/bangers-latin-400-normal.woff2) format('woff2')}
+html,body{margin:0}
+body{background-color:#EFE9DD;background-image:linear-gradient(rgba(26,25,23,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(26,25,23,.055) 1px,transparent 1px);background-size:44px 44px;color:#1A1917;-webkit-text-size-adjust:100%}
+.v{display:none}
+.v-d .pg,.v-p .pg{margin:0 auto;background-image:none;background-color:transparent}
+.v-p .pg{height:auto;min-height:100vh;min-height:100svh;overflow:visible}
+@media (min-width:700px){.v-d{display:block}}
+@media (max-width:699px){.v-p{display:block}body{background-size:32px 32px}}
+.v-d .pg{position:relative;width:1280px;height:900px;overflow:hidden;color:#1A1917;font-family:'IBM Plex Mono',monospace;
+background-color:#EFE9DD;background-image:linear-gradient(rgba(26,25,23,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(26,25,23,.055) 1px,transparent 1px);background-size:44px 44px}
+.v-d a{color:#1A1917;text-decoration:none}
+.v-d .win{position:absolute;background:#FFFDF8;border:2px solid #1A1917;box-shadow:7px 7px 0 #1A1917}
+.v-d .bar{display:flex;justify-content:space-between;align-items:center;padding:6px 10px;border-bottom:2px solid #1A1917;background:linear-gradient(90deg,#F7E9CF,#F5DDD0 55%,#EFE6D6);font-size:13px}
+.v-d .bar i{font-style:normal;width:20px;height:20px;border:2px solid #1A1917;display:grid;place-items:center;font-size:14px;line-height:1;background:#FFFDF8}
+.v-d .crt{position:absolute;left:64px;top:60px;width:440px;z-index:1}
+.v-d .crt img{display:block;width:440px;height:auto}
+.v-d .sign{position:absolute;left:96px;top:30px;width:360px;z-index:4;padding:7px;background:linear-gradient(180deg,#E7DFCC,#D3C9B2);border:2px solid #1A1917;border-radius:6px;box-shadow:5px 5px 0 #1A1917}
+.v-d .sign::before,.v-d .sign::after{content:"";position:absolute;bottom:-24px;width:8px;height:22px;background:#B9AE95;border:2px solid #1A1917;border-top:none}
+.v-d .sign::before{left:60px}
+.v-d .sign::after{right:60px}
+.v-d .led{position:relative;overflow:hidden;white-space:nowrap;height:46px;display:flex;align-items:center;background:#161513;border-radius:3px;box-shadow:inset 0 0 12px rgba(0,0,0,.8)}
+.v-d .led::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,transparent 1.1px,#161513 1.5px);background-size:4px 4px;pointer-events:none;opacity:.55}
+.v-d .led span{display:inline-block;flex:none;padding-right:0;font-family:'Silkscreen',monospace;font-weight:700;font-size:26px;letter-spacing:.06em;color:#FFB347;text-shadow:0 0 6px rgba(255,160,60,.85),0 0 14px rgba(255,120,40,.45);animation:marquee_d 14s linear infinite}
+@keyframes marquee_d{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion: reduce){.v-d .led span{animation:none}}
+.v-d .bang{position:absolute;left:516px;top:36px;width:224px;z-index:6;transform-origin:30% 70%;animation:pop_d .9s cubic-bezier(.2,1.6,.4,1) .7s both}
+.v-d .bang text{font-family:'Bangers',Impact,sans-serif;letter-spacing:2px;paint-order:stroke;stroke:#1A1917;stroke-linejoin:round}
+@keyframes pop_d{0%{transform:scale(.1) rotate(-10deg);opacity:0}60%{transform:scale(1.08) rotate(10deg);opacity:1}100%{transform:scale(1) rotate(7deg);opacity:1}}
+.v-d .road{position:absolute;left:548px;right:0;top:724px;height:70px;z-index:5;pointer-events:none}
+.v-d .car{position:absolute;bottom:0;left:0;animation:drive_d 6s linear 1.4s infinite both}
+.v-d .hop{animation:hop_d .4s cubic-bezier(.3,0,.4,1) infinite alternate;transform-origin:50% 100%}
+.v-d .hop svg{display:block;overflow:visible}
+.v-d .wh{transform-box:view-box;animation:spin_d .45s linear infinite}
+@keyframes spin_d{to{transform:rotate(360deg)}}
+@keyframes drive_d{0%{transform:translateX(0);opacity:0}4%{opacity:1}70%{transform:translateX(780px);opacity:1}100%{transform:translateX(780px);opacity:1}}
+@keyframes hop_d{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(-12px) rotate(-3deg)}}
+.v-d .puff{position:absolute;left:-8px;bottom:12px;width:10px;height:10px;border:2px solid #1A1917;background:#FFFDF8;border-radius:50%;opacity:0;animation:puff_d 1.2s ease-out infinite}
+.v-d .puff:nth-child(3){animation-delay:.4s}
+.v-d .puff:nth-child(4){animation-delay:.8s}
+@keyframes puff_d{0%{transform:translate(0,0) scale(.4);opacity:.9}100%{transform:translate(-34px,-12px) scale(1.3);opacity:0}}
+@media (prefers-reduced-motion: reduce){.v-d .bang{animation:none;transform:rotate(7deg)}
+.v-d .car,.v-d .hop,.v-d .wh,.v-d .puff{animation:none}}
+.v-d .folder{left:640px;top:110px;width:496px;z-index:2}
+.v-d .folder .body{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:24px}
+.v-d .st{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;padding:18px 12px 14px;background:#F6F1E6;border:2px solid #1A1917;box-shadow:inset -3px -3px 0 #CFC5B3,inset 3px 3px 0 #FFFFFF,3px 3px 0 #1A1917}
+.v-d .st svg{width:108px;height:108px;display:block;margin:6px 0 2px}
+.v-d .st span{font-size:14px;padding:2px 6px;border:1px dotted transparent}
+.v-d .st span::after{content:" ↗"}
+.v-d .st:hover span,.v-d .st:focus-visible span{background:#1A1917;color:#FFFDF8;border-color:#1A1917}
+.v-d .st:hover::before,.v-d .st:focus-visible::before{content:"";position:absolute;inset:6px;border:1px dotted #1A1917;pointer-events:none}
+.v-d .st:active{box-shadow:inset 3px 3px 0 #CFC5B3,inset -3px -3px 0 #FFFFFF,1px 1px 0 #1A1917;transform:translate(2px,2px)}
+.v-d .st:active svg,.v-d .st:active span{transform:translate(1px,1px)}
+.v-d .links{left:84px;top:548px;width:440px;z-index:3}
+.v-d .links .body{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:18px}
+.v-d .links .btn.hot{grid-column:1 / -1}
+.v-d .btn{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:#F6F1E6;border:2px solid #1A1917;box-shadow:inset -2px -2px 0 #D8CFBF,inset 2px 2px 0 #FFFFFF,3px 3px 0 #1A1917;font-size:14px;transition:transform .12s ease,box-shadow .12s ease}
+.v-d .btn b{font-weight:400}
+.v-d .btn{position:relative}
+.v-d .btn:hover::before,.v-d .btn:focus-visible::before{content:"";position:absolute;inset:4px;border:1px dotted currentColor;pointer-events:none}
+.v-d .btn:active{transform:translate(2px,2px);box-shadow:inset 2px 2px 0 #D8CFBF,inset -2px -2px 0 #FFFFFF,1px 1px 0 #1A1917}
+.v-d .btn.hot{background:#D9573F;color:#FFFDF8;font-weight:500;box-shadow:inset -2px -2px 0 #B8432F,inset 2px 2px 0 #E98A76,3px 3px 0 #1A1917}
+.v-d .btn.hot:active{box-shadow:inset 2px 2px 0 #B8432F,inset -2px -2px 0 #E98A76,1px 1px 0 #1A1917}
+.v-d .due{margin:4px 2px 0;font-size:13px;color:#6E685D}
+.v-d .due em{font-style:normal;color:#D9573F;font-weight:500}
+.v-d .smile{position:absolute;left:1080px;top:534px;z-index:4;transform:rotate(-8deg);filter:drop-shadow(4px 4px 0 rgba(26,25,23,.18))}
+.v-d .cursor{position:absolute;left:462px;top:614px;z-index:5;transform:rotate(-12deg)}
+.v-d .task{position:absolute;left:0;right:0;bottom:0;height:46px;display:flex;align-items:center;gap:8px;padding:0 10px;background:#E6DFD1;border-top:2px solid #1A1917;box-shadow:inset 0 2px 0 #FFFDF8}
+.v-d .tb{height:30px;display:flex;align-items:center;padding:0 14px;border:2px solid #1A1917;background:#F6F1E6;box-shadow:inset -2px -2px 0 #D8CFBF,inset 2px 2px 0 #FFF;font-size:13px}
+.v-d .tb.start{font-family:'Silkscreen',monospace;font-weight:700}
+.v-d .tb.on{box-shadow:inset 2px 2px 0 #D8CFBF;background:#EDE6D8}
+.v-d .tb.clock{margin-left:auto}
+.v-d .pg{width:1280px;height:auto;min-height:100vh;overflow:hidden;box-sizing:border-box;padding:56px 72px 96px}
+.v-d .win{position:relative;left:auto;top:auto;width:auto}
+.v-d .top{display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:28px}
+.v-d .ttl .body{display:flex;align-items:center;gap:22px;padding:22px 28px}
+.v-d .ttl h1{margin:0;font-family:'Silkscreen',monospace;font-weight:700;font-size:52px;line-height:1;text-shadow:4px 4px 0 rgba(26,25,23,.14)}
+.v-d .ttl .sub{display:block;margin-top:10px;font-size:14px;color:#6E685D}
+.v-d .nav{display:flex;gap:12px;align-items:center}
+.v-d .nav .btn{padding:12px 16px;font-size:14px;gap:12px}
+.v-d .star{position:absolute;left:556px;top:150px;z-index:4;filter:drop-shadow(3px 3px 0 rgba(26,25,23,.18));animation:bob_d 1.6s ease-in-out infinite}
+@keyframes bob_d{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-12px) rotate(6deg)}}
+@media (prefers-reduced-motion: reduce){.v-d .star{animation:none}}
+.v-d .days{display:grid;grid-template-columns:1fr 1fr;gap:40px 36px;margin-top:48px;align-items:start}
+.v-d .d-saturday{margin-top:28px}
+.v-d .d-sunday{grid-column:1 / -1;width:78%;margin-top:-6px}
+.v-d .day .body{padding:18px 22px 10px}
+.v-d .note{margin:0 0 14px;padding:12px 14px;background:#FBF1C9;border:2px solid #1A1917;box-shadow:3px 3px 0 #1A1917;font-size:14px;line-height:1.5}
+.v-d .row{display:grid;grid-template-columns:86px minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:11px 0;border-top:1px dashed #CFC5B3}
+.v-d .row:first-child{border-top:0}
+.v-d .row .t{font-size:12px;color:#8A8274}
+.v-d .row .w{font-size:15px;line-height:1.4}
+.v-d .row .n{font-size:12px;color:#8A8274;text-align:right;max-width:200px}
+.v-d .pl{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:#B3AB9B;font-weight:500}
+.v-d .pl:hover{background:#1A1917;color:#FFFDF8;text-decoration:none}
+.v-p .pg{position:relative;width:1280px;height:900px;overflow:hidden;color:#1A1917;font-family:'IBM Plex Mono',monospace;
+background-color:#EFE9DD;background-image:linear-gradient(rgba(26,25,23,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(26,25,23,.055) 1px,transparent 1px);background-size:44px 44px}
+.v-p a{color:#1A1917;text-decoration:none}
+.v-p .win{position:absolute;background:#FFFDF8;border:2px solid #1A1917;box-shadow:7px 7px 0 #1A1917}
+.v-p .bar{display:flex;justify-content:space-between;align-items:center;padding:6px 10px;border-bottom:2px solid #1A1917;background:linear-gradient(90deg,#F7E9CF,#F5DDD0 55%,#EFE6D6);font-size:13px}
+.v-p .bar i{font-style:normal;width:20px;height:20px;border:2px solid #1A1917;display:grid;place-items:center;font-size:14px;line-height:1;background:#FFFDF8}
+.v-p .crt{position:absolute;left:64px;top:60px;width:440px;z-index:1}
+.v-p .crt img{display:block;width:440px;height:auto}
+.v-p .sign{position:absolute;left:96px;top:30px;width:360px;z-index:4;padding:7px;background:linear-gradient(180deg,#E7DFCC,#D3C9B2);border:2px solid #1A1917;border-radius:6px;box-shadow:5px 5px 0 #1A1917}
+.v-p .sign::before,.v-p .sign::after{content:"";position:absolute;bottom:-24px;width:8px;height:22px;background:#B9AE95;border:2px solid #1A1917;border-top:none}
+.v-p .sign::before{left:60px}
+.v-p .sign::after{right:60px}
+.v-p .led{position:relative;overflow:hidden;white-space:nowrap;height:46px;display:flex;align-items:center;background:#161513;border-radius:3px;box-shadow:inset 0 0 12px rgba(0,0,0,.8)}
+.v-p .led::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,transparent 1.1px,#161513 1.5px);background-size:4px 4px;pointer-events:none;opacity:.55}
+.v-p .led span{display:inline-block;flex:none;padding-right:0;font-family:'Silkscreen',monospace;font-weight:700;font-size:26px;letter-spacing:.06em;color:#FFB347;text-shadow:0 0 6px rgba(255,160,60,.85),0 0 14px rgba(255,120,40,.45);animation:marquee_p 14s linear infinite}
+@keyframes marquee_p{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion: reduce){.v-p .led span{animation:none}}
+.v-p .bang{position:absolute;left:516px;top:36px;width:224px;z-index:6;transform-origin:30% 70%;animation:pop_p .9s cubic-bezier(.2,1.6,.4,1) .7s both}
+.v-p .bang text{font-family:'Bangers',Impact,sans-serif;letter-spacing:2px;paint-order:stroke;stroke:#1A1917;stroke-linejoin:round}
+@keyframes pop_p{0%{transform:scale(.1) rotate(-10deg);opacity:0}60%{transform:scale(1.08) rotate(10deg);opacity:1}100%{transform:scale(1) rotate(7deg);opacity:1}}
+.v-p .road{position:absolute;left:548px;right:0;top:724px;height:70px;z-index:5;pointer-events:none}
+.v-p .car{position:absolute;bottom:0;left:0;animation:drive_p 6s linear 1.4s infinite both}
+.v-p .hop{animation:hop_p .4s cubic-bezier(.3,0,.4,1) infinite alternate;transform-origin:50% 100%}
+.v-p .hop svg{display:block;overflow:visible}
+.v-p .wh{transform-box:view-box;animation:spin_p .45s linear infinite}
+@keyframes spin_p{to{transform:rotate(360deg)}}
+@keyframes drive_p{0%{transform:translateX(0);opacity:0}4%{opacity:1}70%{transform:translateX(780px);opacity:1}100%{transform:translateX(780px);opacity:1}}
+@keyframes hop_p{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(-12px) rotate(-3deg)}}
+.v-p .puff{position:absolute;left:-8px;bottom:12px;width:10px;height:10px;border:2px solid #1A1917;background:#FFFDF8;border-radius:50%;opacity:0;animation:puff_p 1.2s ease-out infinite}
+.v-p .puff:nth-child(3){animation-delay:.4s}
+.v-p .puff:nth-child(4){animation-delay:.8s}
+@keyframes puff_p{0%{transform:translate(0,0) scale(.4);opacity:.9}100%{transform:translate(-34px,-12px) scale(1.3);opacity:0}}
+@media (prefers-reduced-motion: reduce){.v-p .bang{animation:none;transform:rotate(7deg)}
+.v-p .car,.v-p .hop,.v-p .wh,.v-p .puff{animation:none}}
+.v-p .folder{left:640px;top:110px;width:496px;z-index:2}
+.v-p .folder .body{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:24px}
+.v-p .st{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;padding:18px 12px 14px;background:#F6F1E6;border:2px solid #1A1917;box-shadow:inset -3px -3px 0 #CFC5B3,inset 3px 3px 0 #FFFFFF,3px 3px 0 #1A1917}
+.v-p .st svg{width:108px;height:108px;display:block;margin:6px 0 2px}
+.v-p .st span{font-size:14px;padding:2px 6px;border:1px dotted transparent}
+.v-p .st span::after{content:" ↗"}
+.v-p .st:hover span,.v-p .st:focus-visible span{background:#1A1917;color:#FFFDF8;border-color:#1A1917}
+.v-p .st:hover::before,.v-p .st:focus-visible::before{content:"";position:absolute;inset:6px;border:1px dotted #1A1917;pointer-events:none}
+.v-p .st:active{box-shadow:inset 3px 3px 0 #CFC5B3,inset -3px -3px 0 #FFFFFF,1px 1px 0 #1A1917;transform:translate(2px,2px)}
+.v-p .st:active svg,.v-p .st:active span{transform:translate(1px,1px)}
+.v-p .links{left:84px;top:548px;width:440px;z-index:3}
+.v-p .links .body{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:18px}
+.v-p .links .btn.hot{grid-column:1 / -1}
+.v-p .btn{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:#F6F1E6;border:2px solid #1A1917;box-shadow:inset -2px -2px 0 #D8CFBF,inset 2px 2px 0 #FFFFFF,3px 3px 0 #1A1917;font-size:14px;transition:transform .12s ease,box-shadow .12s ease}
+.v-p .btn b{font-weight:400}
+.v-p .btn{position:relative}
+.v-p .btn:hover::before,.v-p .btn:focus-visible::before{content:"";position:absolute;inset:4px;border:1px dotted currentColor;pointer-events:none}
+.v-p .btn:active{transform:translate(2px,2px);box-shadow:inset 2px 2px 0 #D8CFBF,inset -2px -2px 0 #FFFFFF,1px 1px 0 #1A1917}
+.v-p .btn.hot{background:#D9573F;color:#FFFDF8;font-weight:500;box-shadow:inset -2px -2px 0 #B8432F,inset 2px 2px 0 #E98A76,3px 3px 0 #1A1917}
+.v-p .btn.hot:active{box-shadow:inset 2px 2px 0 #B8432F,inset -2px -2px 0 #E98A76,1px 1px 0 #1A1917}
+.v-p .due{margin:4px 2px 0;font-size:13px;color:#6E685D}
+.v-p .due em{font-style:normal;color:#D9573F;font-weight:500}
+.v-p .smile{position:absolute;left:1080px;top:534px;z-index:4;transform:rotate(-8deg);filter:drop-shadow(4px 4px 0 rgba(26,25,23,.18))}
+.v-p .cursor{position:absolute;left:462px;top:614px;z-index:5;transform:rotate(-12deg)}
+.v-p .task{position:absolute;left:0;right:0;bottom:0;height:46px;display:flex;align-items:center;gap:8px;padding:0 10px;background:#E6DFD1;border-top:2px solid #1A1917;box-shadow:inset 0 2px 0 #FFFDF8}
+.v-p .tb{height:30px;display:flex;align-items:center;padding:0 14px;border:2px solid #1A1917;background:#F6F1E6;box-shadow:inset -2px -2px 0 #D8CFBF,inset 2px 2px 0 #FFF;font-size:13px}
+.v-p .tb.start{font-family:'Silkscreen',monospace;font-weight:700}
+.v-p .tb.on{box-shadow:inset 2px 2px 0 #D8CFBF;background:#EDE6D8}
+.v-p .tb.clock{margin-left:auto}
+.v-p .pg{width:1280px;height:auto;min-height:100vh;overflow:hidden;box-sizing:border-box;padding:56px 72px 96px}
+.v-p .win{position:relative;left:auto;top:auto;width:auto}
+.v-p .top{display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:28px}
+.v-p .ttl .body{display:flex;align-items:center;gap:22px;padding:22px 28px}
+.v-p .ttl h1{margin:0;font-family:'Silkscreen',monospace;font-weight:700;font-size:52px;line-height:1;text-shadow:4px 4px 0 rgba(26,25,23,.14)}
+.v-p .ttl .sub{display:block;margin-top:10px;font-size:14px;color:#6E685D}
+.v-p .nav{display:flex;gap:12px;align-items:center}
+.v-p .nav .btn{padding:12px 16px;font-size:14px;gap:12px}
+.v-p .star{position:absolute;left:556px;top:150px;z-index:4;filter:drop-shadow(3px 3px 0 rgba(26,25,23,.18));animation:bob_p 1.6s ease-in-out infinite}
+@keyframes bob_p{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-12px) rotate(6deg)}}
+@media (prefers-reduced-motion: reduce){.v-p .star{animation:none}}
+.v-p .days{display:grid;grid-template-columns:1fr 1fr;gap:40px 36px;margin-top:48px;align-items:start}
+.v-p .d-saturday{margin-top:28px}
+.v-p .d-sunday{grid-column:1 / -1;width:78%;margin-top:-6px}
+.v-p .day .body{padding:18px 22px 10px}
+.v-p .note{margin:0 0 14px;padding:12px 14px;background:#FBF1C9;border:2px solid #1A1917;box-shadow:3px 3px 0 #1A1917;font-size:14px;line-height:1.5}
+.v-p .row{display:grid;grid-template-columns:86px minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:11px 0;border-top:1px dashed #CFC5B3}
+.v-p .row:first-child{border-top:0}
+.v-p .row .t{font-size:12px;color:#8A8274}
+.v-p .row .w{font-size:15px;line-height:1.4}
+.v-p .row .n{font-size:12px;color:#8A8274;text-align:right;max-width:200px}
+.v-p .pl{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:#B3AB9B;font-weight:500}
+.v-p .pl:hover{background:#1A1917;color:#FFFDF8;text-decoration:none}
+.v-p .pg{width:393px;height:852px;min-height:0;overflow-x:hidden;overflow-y:auto;padding:22px 16px 60px;background-size:32px 32px}
+.v-p .top{display:block}
+.v-p .ttl .body{gap:14px;padding:16px 16px}
+.v-p .ttl h1{font-size:30px}
+.v-p .ttl .sub{font-size:12px;margin-top:6px}
+.v-p .ttl svg{width:44px;height:44px}
+.v-p .nav{margin-top:18px;display:grid;grid-template-columns:1fr 1.4fr;gap:10px}
+.v-p .nav .btn{font-size:12px;padding:11px 12px}
+.v-p .star{left:auto;right:22px;top:100px}
+.v-p .days{display:flex;flex-direction:column;gap:26px;margin-top:26px}
+.v-p .d-saturday,.v-p .d-sunday{margin-top:0;width:auto}
+.v-p .win{box-shadow:5px 5px 0 #1A1917}
+.v-p .day .body{padding:14px 14px 6px}
+.v-p .note{font-size:12px;padding:10px 12px}
+.v-p .row{grid-template-columns:62px minmax(0,1fr);grid-template-areas:"t w" ". n";row-gap:3px;padding:10px 0}
+.v-p .row .t{grid-area:t;font-size:11px}
+.v-p .row .w{grid-area:w;font-size:13px}
+.v-p .row .n{grid-area:n;text-align:left;font-size:11px;max-width:none}
+.v-p .row .n:empty{display:none}
+</style>
+<script>(function(){if(window.__wolClick)return;window.__wolClick=1;var ctx;function click(){try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();var t=ctx.currentTime,o=ctx.createOscillator(),g=ctx.createGain();o.type='square';o.frequency.setValueAtTime(1900,t);o.frequency.exponentialRampToValueAtTime(700,t+.03);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.12,t+.003);g.gain.exponentialRampToValueAtTime(.0001,t+.06);o.connect(g).connect(ctx.destination);o.start(t);o.stop(t+.07);}catch(e){}}document.addEventListener('pointerdown',function(e){if(e.target.closest&&e.target.closest('a.st,a.btn,.tb,a.bangl'))click();},true);})();</script>
 </head>
 <body>
-<main class="page">
-  <div class="wrap">
-    <div class="topbar"><a class="back" href="index.html"><span>← weekend of legends</span></a><span class="tb-right"><span>vol. iv</span><a class="home-stamp" href="index.html" aria-label="back to home"><img src="img/players.webp" alt="" width="52" height="52"></a></span></div>
-    <div class="it-head">
-      <img src="img/itinerary.webp" alt="" width="200" height="200">
-      <div><h1>itinerary</h1><span class="sub">dec 11–13</span></div>
-      <a class="box" href="https://app.notion.com/p/237a286248b04c03af60acd6c97fdad2?v=3fe288f46aa381138f2f000caa6b8c9f" target="_blank" rel="noopener">full job list here<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
-    </div>
-    <div class="days">
-    <section class="day">
-      <h2>friday</h2>
-      <p class="note">take friday off if you can! make sure to coordinate your car on the way up.</p>
-      <div class="rows">
-        <div class="row"><span class="t">4pm</span><span class="w">arrive 4pm onwards</span><span class="n"></span></div>
-        <div class="row"><span class="t">drive</span><span class="w">dinner on the drive or order in</span><span class="n">drivers: tali · dee · ellie · riley · corey</span></div>
-        <div class="row"><span class="t">7:30pm</span><span class="w"><a class="u u-lite" href="prompt.html">presentations pt 1</a></span><span class="n">tali</span></div>
-        <div class="row"><span class="t">after</span><span class="w">vibe</span><span class="n">drinks: emily m · ryan</span></div>
-      </div>
-    </section>
-    <section class="day">
-      <h2>saturday</h2>
-      <p class="note">make sure to bring a hiking outfit and a nice dinner outfit. also a bathing suit</p>
-      <div class="rows">
-        <div class="row"><span class="t">9:30am</span><span class="w">breakfast + <a class="u u-lite" href="prompt.html">presentations pt 2</a>, done by 12!!</span><span class="n">breakfast: corey · emily m · ellie</span></div>
-        <div class="row"><span class="t">12pm</span><span class="w">hike, lunch on the way / snacks from house</span><span class="n">carly · emily c</span></div>
-        <div class="row"><span class="t">4pm</span><span class="w">we're back. hot tub / chill</span><span class="n">drinks: emily b · ally</span></div>
-        <div class="row"><span class="t">7pm</span><span class="w">dinner. we are dressing up</span><span class="n">daniel · riley · ilana</span></div>
-        <div class="row"><span class="t">after</span><span class="w">rage: dancey + vibey rooms</span><span class="n">soroush · justin · corey · ellie</span></div>
-      </div>
-    </section>
-    <section class="day full">
-      <h2>sunday</h2>
-      <p class="note">different cars can leave at different times! pretty flexible day as long as everyone helps clean up.</p>
-      <div class="rows">
-        <div class="row"><span class="t">8:30am</span><span class="w">yoga w lila (30 min)</span><span class="n">lila</span></div>
-        <div class="row"><span class="t">9–10am</span><span class="w">cleanup alert!</span><span class="n"></span></div>
-        <div class="row"><span class="t">10am</span><span class="w">leave</span><span class="n"></span></div>
-        <div class="row"><span class="t">11am</span><span class="w">diner</span><span class="n">dee</span></div>
-        <div class="row"><span class="t">on the way</span><span class="w">optional stop on the way back?</span><span class="n"></span></div>
-      </div>
-    </section>
-    </div>
-  </div>
-</main>
+<div class="v v-d">
+<div class="pg">
+<div class="top">
+<div class="win ttl"><div class="bar"><span>itinerary</span><i>×</i></div><div class="body"><svg viewBox="0 0 100 100" width="64" height="64" aria-hidden="true"><rect x="23.75" y="18.50" width="5.30" height="5.30" fill="#1A1917"/><rect x="65.75" y="18.50" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="23.75" width="73.55" height="5.30" fill="#1A1917"/><rect x="13.25" y="29.00" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="29.00" width="63.05" height="5.30" fill="#D9573F"/><rect x="81.50" y="29.00" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="34.25" width="73.55" height="5.30" fill="#1A1917"/><rect x="13.25" y="39.50" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="39.50" width="63.05" height="5.30" fill="#F5DC8E"/><rect x="81.50" y="39.50" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="44.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="44.75" width="5.30" height="5.30" fill="#F5DC8E"/><rect x="23.75" y="44.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="29.00" y="44.75" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="39.50" y="44.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="44.75" y="44.75" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="55.25" y="44.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="60.50" y="44.75" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="71.00" y="44.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="76.25" y="44.75" width="5.30" height="5.30" fill="#F5DC8E"/><rect x="81.50" y="44.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="50.00" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="50.00" width="63.05" height="5.30" fill="#F5DC8E"/><rect x="81.50" y="50.00" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="55.25" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="55.25" width="5.30" height="5.30" fill="#F5DC8E"/><rect x="23.75" y="55.25" width="5.30" height="5.30" fill="#1A1917"/><rect x="29.00" y="55.25" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="39.50" y="55.25" width="5.30" height="5.30" fill="#1A1917"/><rect x="44.75" y="55.25" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="55.25" y="55.25" width="5.30" height="5.30" fill="#1A1917"/><rect x="60.50" y="55.25" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="71.00" y="55.25" width="5.30" height="5.30" fill="#1A1917"/><rect x="76.25" y="55.25" width="5.30" height="5.30" fill="#F5DC8E"/><rect x="81.50" y="55.25" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="60.50" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="60.50" width="63.05" height="5.30" fill="#F5DC8E"/><rect x="81.50" y="60.50" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="65.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="65.75" width="5.30" height="5.30" fill="#F5DC8E"/><rect x="23.75" y="65.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="29.00" y="65.75" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="39.50" y="65.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="44.75" y="65.75" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="55.25" y="65.75" width="5.30" height="5.30" fill="#D9573F"/><rect x="60.50" y="65.75" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="71.00" y="65.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="76.25" y="65.75" width="5.30" height="5.30" fill="#F5DC8E"/><rect x="81.50" y="65.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="71.00" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="71.00" width="63.05" height="5.30" fill="#F5DC8E"/><rect x="81.50" y="71.00" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="76.25" width="73.55" height="5.30" fill="#1A1917"/></svg><div><h1>ITINERARY</h1><span class="sub">dec 11–13</span></div></div></div>
+<span></span>
+<div class="nav"><a class="btn" href="/"><span>← home</span></a><a class="btn" href="https://app.notion.com/p/237a286248b04c03af60acd6c97fdad2?v=3fe288f46aa381138f2f000caa6b8c9f" target="_blank" rel="noopener"><span>full job list</span><b>↗</b></a></div>
+</div>
+<div class="days"><div class="win day d-friday"><div class="bar"><span>friday.txt</span><i>×</i></div><div class="body"><p class="note">take friday off if you can! make sure to coordinate your car on the way up.</p><div class="rows"><div class="row"><span class="t">4pm</span><span class="w">arrive 4pm onwards</span><span class="n"></span></div><div class="row"><span class="t">drive</span><span class="w">dinner on the drive or order in</span><span class="n">drivers: tali · ellie · riley · corey</span></div><div class="row"><span class="t">8:30-ish</span><span class="w"><a class="pl" href="/prompt">presentations pt 1</a></span><span class="n">tali</span></div><div class="row"><span class="t">after</span><span class="w">vibe</span><span class="n">drinks: emily m · ryan</span></div></div></div></div><div class="win day d-saturday"><div class="bar"><span>saturday.txt</span><i>×</i></div><div class="body"><p class="note">make sure to bring a hiking outfit and a nice dinner outfit. also a bathing suit</p><div class="rows"><div class="row"><span class="t">9:30am</span><span class="w">breakfast + <a class="pl" href="/prompt">presentations pt 2</a>, done by 12!!</span><span class="n">breakfast: corey · emily g · ellie</span></div><div class="row"><span class="t">12pm</span><span class="w">hike, lunch on the way / snacks from house</span><span class="n">carly · emily g</span></div><div class="row"><span class="t">4pm</span><span class="w">we're back. hot tub / chill</span><span class="n">drinks: emily b · ally</span></div><div class="row"><span class="t">7pm</span><span class="w">dinner. we are dressing up</span><span class="n">daniel · riley · ilana</span></div><div class="row"><span class="t">after</span><span class="w">rage: dancey + vibey rooms</span><span class="n">soroush · justin · corey · ellie</span></div></div></div></div><div class="win day d-sunday"><div class="bar"><span>sunday.txt</span><i>×</i></div><div class="body"><p class="note">different cars can leave at different times! pretty flexible day as long as everyone helps clean up.</p><div class="rows"><div class="row"><span class="t">8:30am</span><span class="w">yoga w lila (30 min)</span><span class="n">lila</span></div><div class="row"><span class="t">9–10am</span><span class="w">cleanup alert!</span><span class="n"></span></div><div class="row"><span class="t">10am</span><span class="w">leave</span><span class="n"></span></div><div class="row"><span class="t">11am</span><span class="w">diner</span><span class="n">dee</span></div><div class="row"><span class="t">on the way</span><span class="w">optional stop on the way back?</span><span class="n"></span></div></div></div></div></div>
+</div>
+</div>
+<div class="v v-p">
+<div class="pg">
+<div class="top"><div class="win ttl"><div class="bar"><span>itinerary</span><i>×</i></div><div class="body"><svg viewBox="0 0 100 100" width="64" height="64" aria-hidden="true"><rect x="23.75" y="18.50" width="5.30" height="5.30" fill="#1A1917"/><rect x="65.75" y="18.50" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="23.75" width="73.55" height="5.30" fill="#1A1917"/><rect x="13.25" y="29.00" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="29.00" width="63.05" height="5.30" fill="#D9573F"/><rect x="81.50" y="29.00" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="34.25" width="73.55" height="5.30" fill="#1A1917"/><rect x="13.25" y="39.50" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="39.50" width="63.05" height="5.30" fill="#F5DC8E"/><rect x="81.50" y="39.50" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="44.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="44.75" width="5.30" height="5.30" fill="#F5DC8E"/><rect x="23.75" y="44.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="29.00" y="44.75" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="39.50" y="44.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="44.75" y="44.75" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="55.25" y="44.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="60.50" y="44.75" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="71.00" y="44.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="76.25" y="44.75" width="5.30" height="5.30" fill="#F5DC8E"/><rect x="81.50" y="44.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="50.00" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="50.00" width="63.05" height="5.30" fill="#F5DC8E"/><rect x="81.50" y="50.00" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="55.25" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="55.25" width="5.30" height="5.30" fill="#F5DC8E"/><rect x="23.75" y="55.25" width="5.30" height="5.30" fill="#1A1917"/><rect x="29.00" y="55.25" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="39.50" y="55.25" width="5.30" height="5.30" fill="#1A1917"/><rect x="44.75" y="55.25" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="55.25" y="55.25" width="5.30" height="5.30" fill="#1A1917"/><rect x="60.50" y="55.25" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="71.00" y="55.25" width="5.30" height="5.30" fill="#1A1917"/><rect x="76.25" y="55.25" width="5.30" height="5.30" fill="#F5DC8E"/><rect x="81.50" y="55.25" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="60.50" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="60.50" width="63.05" height="5.30" fill="#F5DC8E"/><rect x="81.50" y="60.50" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="65.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="65.75" width="5.30" height="5.30" fill="#F5DC8E"/><rect x="23.75" y="65.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="29.00" y="65.75" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="39.50" y="65.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="44.75" y="65.75" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="55.25" y="65.75" width="5.30" height="5.30" fill="#D9573F"/><rect x="60.50" y="65.75" width="10.55" height="5.30" fill="#F5DC8E"/><rect x="71.00" y="65.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="76.25" y="65.75" width="5.30" height="5.30" fill="#F5DC8E"/><rect x="81.50" y="65.75" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="71.00" width="5.30" height="5.30" fill="#1A1917"/><rect x="18.50" y="71.00" width="63.05" height="5.30" fill="#F5DC8E"/><rect x="81.50" y="71.00" width="5.30" height="5.30" fill="#1A1917"/><rect x="13.25" y="76.25" width="73.55" height="5.30" fill="#1A1917"/></svg><div><h1>ITINERARY</h1><span class="sub">dec 11–13</span></div></div></div>
+<div class="nav"><a class="btn" href="/"><span>← home</span></a><a class="btn" href="https://app.notion.com/p/237a286248b04c03af60acd6c97fdad2?v=3fe288f46aa381138f2f000caa6b8c9f" target="_blank" rel="noopener"><span>full job list</span><b>↗</b></a></div></div>
+<div class="days"><div class="win day d-friday"><div class="bar"><span>friday.txt</span><i>×</i></div><div class="body"><p class="note">take friday off if you can! make sure to coordinate your car on the way up.</p><div class="rows"><div class="row"><span class="t">4pm</span><span class="w">arrive 4pm onwards</span><span class="n"></span></div><div class="row"><span class="t">drive</span><span class="w">dinner on the drive or order in</span><span class="n">drivers: tali · ellie · riley · corey</span></div><div class="row"><span class="t">8:30-ish</span><span class="w"><a class="pl" href="/prompt">presentations pt 1</a></span><span class="n">tali</span></div><div class="row"><span class="t">after</span><span class="w">vibe</span><span class="n">drinks: emily m · ryan</span></div></div></div></div><div class="win day d-saturday"><div class="bar"><span>saturday.txt</span><i>×</i></div><div class="body"><p class="note">make sure to bring a hiking outfit and a nice dinner outfit. also a bathing suit</p><div class="rows"><div class="row"><span class="t">9:30am</span><span class="w">breakfast + <a class="pl" href="/prompt">presentations pt 2</a>, done by 12!!</span><span class="n">breakfast: corey · emily g · ellie</span></div><div class="row"><span class="t">12pm</span><span class="w">hike, lunch on the way / snacks from house</span><span class="n">carly · emily g</span></div><div class="row"><span class="t">4pm</span><span class="w">we're back. hot tub / chill</span><span class="n">drinks: emily b · ally</span></div><div class="row"><span class="t">7pm</span><span class="w">dinner. we are dressing up</span><span class="n">daniel · riley · ilana</span></div><div class="row"><span class="t">after</span><span class="w">rage: dancey + vibey rooms</span><span class="n">soroush · justin · corey · ellie</span></div></div></div></div><div class="win day d-sunday"><div class="bar"><span>sunday.txt</span><i>×</i></div><div class="body"><p class="note">different cars can leave at different times! pretty flexible day as long as everyone helps clean up.</p><div class="rows"><div class="row"><span class="t">8:30am</span><span class="w">yoga w lila (30 min)</span><span class="n">lila</span></div><div class="row"><span class="t">9–10am</span><span class="w">cleanup alert!</span><span class="n"></span></div><div class="row"><span class="t">10am</span><span class="w">leave</span><span class="n"></span></div><div class="row"><span class="t">11am</span><span class="w">diner</span><span class="n">dee</span></div><div class="row"><span class="t">on the way</span><span class="w">optional stop on the way back?</span><span class="n"></span></div></div></div></div></div>
+</div>
+</div>
+<script>
+(function(){function fit(){var w=document.documentElement.clientWidth,d=document.querySelector('.v-d .pg'),p=document.querySelector('.v-p .pg');if(d)d.style.zoom=w<1280&&w>=700?(w/1280):'';if(p)p.style.zoom=w<700?(w/393):'';}fit();addEventListener('resize',fit);})();
+</script>
 </body>
 </html>
